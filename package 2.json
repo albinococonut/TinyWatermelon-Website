@@ -1,0 +1,17 @@
+{
+  "name": "watermelon",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "demo:dev": "npm --workspace apps/demo run dev",
+    "demo:build": "npm --workspace apps/demo run build",
+    "demo:start": "npm --workspace apps/demo run start",
+    "app:dev": "npm --workspace apps/app run dev",
+    "app:build": "npm --workspace apps/app run build",
+    "app:start": "npm --workspace apps/app run start"
+  }
+}

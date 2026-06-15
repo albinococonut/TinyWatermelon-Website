@@ -1,0 +1,26 @@
+# dependencies (hoisted to root)
+node_modules
+
+# per-app build artifacts
+**/.next
+**/out
+**/build
+**/dist
+
+# vercel
+**/.vercel
+
+# system
+.DS_Store
+*.pem
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env
+.env*.local
+
+# turbo / build cache (future)
+.turbo
